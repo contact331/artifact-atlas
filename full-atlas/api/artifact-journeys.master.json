@@ -1,0 +1,538 @@
+{
+  "schema_version": 1,
+  "id_namespace": "Artifact Atlas canonical ART IDs",
+  "artifacts": {
+    "ART-01": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-01",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-02": {
+      "status": "needs_research"
+    },
+    "ART-03": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-03",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-04": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-04",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-05": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-05",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-06": {
+      "status": "needs_research"
+    },
+    "ART-07": {
+      "status": "needs_research"
+    },
+    "ART-08": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-08",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-09": {
+      "status": "needs_research"
+    },
+    "ART-10": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-10",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-11": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-11",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-12": {
+      "status": "needs_research"
+    },
+    "ART-13": {
+      "status": "needs_research"
+    },
+    "ART-14": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-14",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-15": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-15",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-16": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-16",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-17": {
+      "status": "needs_research"
+    },
+    "ART-18": {
+      "status": "needs_research"
+    },
+    "ART-19": {
+      "status": "needs_research"
+    },
+    "ART-20": {
+      "status": "needs_research"
+    },
+    "ART-21": {
+      "status": "needs_research"
+    },
+    "ART-22": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-22",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-23": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-23",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-24": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-24",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-25": {
+      "status": "needs_research"
+    },
+    "ART-26": {
+      "status": "needs_research"
+    },
+    "ART-27": {
+      "status": "needs_research"
+    },
+    "ART-28": {
+      "status": "needs_research"
+    },
+    "ART-29": {
+      "status": "needs_research"
+    },
+    "ART-30": {
+      "status": "needs_research"
+    },
+    "ART-31": {
+      "status": "needs_research"
+    },
+    "ART-32": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-32",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-33": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-33",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-34": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-34",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-35": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-35",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-36": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-36",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-37": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-37",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-38": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-38",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-39": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-39",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-40": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-40",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-41": {
+      "status": "needs_research"
+    },
+    "ART-42": {
+      "status": "needs_research"
+    },
+    "ART-43": {
+      "status": "needs_research"
+    },
+    "ART-44": {
+      "status": "needs_research"
+    },
+    "ART-45": {
+      "status": "needs_research"
+    },
+    "ART-46": {
+      "status": "needs_research"
+    },
+    "ART-47": {
+      "status": "needs_research"
+    },
+    "ART-48": {
+      "status": "needs_research"
+    },
+    "ART-49": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-49",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-50": {
+      "status": "needs_research"
+    },
+    "ART-51": {
+      "status": "needs_research"
+    },
+    "ART-52": {
+      "status": "needs_research"
+    },
+    "ART-53": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-53",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-54": {
+      "status": "needs_research"
+    },
+    "ART-55": {
+      "status": "source_backed",
+      "title": "Pimp Fashion",
+      "intro": "The artworks came first. The book, the redemption experiment, and the later NFT editions were separate steps.",
+      "sources": {
+        "archive": {
+          "label": "Marquise Museum Archive",
+          "url": "https://marquise-museum-archive.vercel.app/",
+          "kind": "owner_curated_archive"
+        },
+        "chronology": {
+          "label": "Museum evidence timeline",
+          "url": "https://marquise-museum-archive.vercel.app/timeline",
+          "kind": "owner_curated_chronology"
+        },
+        "announcement": {
+          "label": "Historical Bitcointalk thread",
+          "url": "https://bitcointalk.org/index.php?topic=2970288.0",
+          "kind": "historical_thread_with_later_edits"
+        },
+        "demo": {
+          "label": "2018 Pimp Fashion Demo · preserved publication",
+          "url": "https://archive.org/details/20181104PimpFashionDemo",
+          "kind": "archive_record_cited_by_museum"
+        }
+      },
+      "steps": [
+        {
+          "phase": "idea",
+          "title": "The collage series comes first",
+          "copy": "Pimp Fashion began as digital artwork in 2015–16, before the blockchain project. Its creator describes the series as a parody of jet-set culture.",
+          "source": "announcement"
+        },
+        {
+          "phase": "problem",
+          "title": "How do you connect a token to a real work?",
+          "copy": "Once the art had a physical edition, a token alone did not identify a particular object or explain how to redeem it. That is the practical problem the later records document; it is not an inferred motive for making the art.",
+          "source": "chronology"
+        },
+        {
+          "phase": "method",
+          "title": "The book gives the project a tangible object",
+          "copy": "Selected works became physical book-objects. The museum’s archive places the first publication and fungible-token experiment in 2017, after the original art cycle.",
+          "source": "archive"
+        },
+        {
+          "phase": "solution",
+          "title": "A documented path from token to book",
+          "copy": "Early 2018 records named the Pimp Fashion book and described a redemption procedure. The museum timeline distinguishes that proposal from separate recipient evidence.",
+          "source": "chronology"
+        },
+        {
+          "phase": "completion",
+          "title": "The demo survives; NFTs arrive later",
+          "copy": "A late-2018 Pimp Fashion Demo publication survives in the archive. Later NFT representation is a separate phase, not the format of the 2017 release.",
+          "source": "archive"
+        }
+      ],
+      "limit": "The forum thread has later edits. These sources document stages of the project, not the number of sales or redemptions.",
+      "finished_links": [
+        {
+          "source": "announcement",
+          "icon": "forum",
+          "label": "Read the historical announcement",
+          "context": "Bitcointalk · historical thread, later edits"
+        },
+        {
+          "source": "demo",
+          "icon": "book",
+          "label": "Open the 2018 Pimp Fashion Demo",
+          "context": "Internet Archive · preserved publication"
+        }
+      ]
+    },
+    "ART-56": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-56",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-57": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-57",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-58": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-58",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-59": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-59",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-60": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-60",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-61": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-61",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    },
+    "ART-62": {
+      "status": "needs_research"
+    },
+    "ART-63": {
+      "status": "needs_research"
+    },
+    "ART-64": {
+      "status": "needs_research"
+    },
+    "ART-65": {
+      "status": "needs_research"
+    },
+    "ART-66": {
+      "status": "needs_research"
+    },
+    "ART-67": {
+      "status": "needs_research"
+    },
+    "ART-68": {
+      "status": "needs_research"
+    },
+    "ART-69": {
+      "status": "needs_research"
+    },
+    "ART-70": {
+      "status": "needs_research"
+    },
+    "ART-71": {
+      "status": "existing_custom",
+      "authority": {
+        "dataset": "data/atlas.json",
+        "artifact_id": "ART-71",
+        "fields": [
+          "methodology.curated_route",
+          "methodology.curated_breakthroughs"
+        ]
+      }
+    }
+  }
+}
