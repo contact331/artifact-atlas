@@ -17,7 +17,7 @@ test('ART-55 has five evidence-linked stages and one contextual Finished product
  const j=master.artifacts['ART-55'];
  assert.deepEqual(j.steps.map(x=>x.phase),['idea','problem','method','solution','completion']);
  for(const x of j.steps) assert.equal(new URL(j.sources[x.source].url).protocol,'https:');
- assert.equal(j.finished_link.icon,'bitcointalk-favicon');
+ assert.equal(j.finished_link.icon,'bitcointalk-source-mark');
  assert.equal(j.finished_link.source,'announcement');
  assert.ok(!('finished_links' in j));
  assert.equal(j.sources.announcement.url,'https://bitcointalk.org/index.php?topic=2970288.0');
@@ -43,7 +43,7 @@ test('pinned production JS: scope, section numbering and correct rendering',{ski
  assert.doesNotMatch(authored,/Discover|FLY.WHEEL|Feedback/);
  assert.match(route({id:'ART-48',methodology:{}}),/not ready/);
  assert.match(finish({id:'ART-55'}),/bitcointalk\.org/);
- assert.equal((finish({id:'ART-55'}).match(/<img /g)||[]).length,1);
+ assert.equal((finish({id:'ART-55'}).match(/<svg /g)||[]).length,1);
  assert.equal((finish({id:'ART-55'}).match(/<a /g)||[]).length,1);
  assert.equal(finish({id:'ART-04'}),'');
 });

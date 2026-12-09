@@ -417,7 +417,7 @@
       "limit": "The forum thread has later edits. These sources document stages of the project, not the number of sales or redemptions.",
       "finished_link": {
         "source": "announcement",
-        "icon": "bitcointalk-favicon",
+        "icon": "bitcointalk-source-mark",
         "label": "Read the historical announcement",
         "context": "bitcointalk.org · Thread opened Feb 2018 · Later edits"
       }
