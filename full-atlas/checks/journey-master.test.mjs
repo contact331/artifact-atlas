@@ -36,7 +36,7 @@ test('pinned production JS: scope, section numbering and correct rendering',{ski
  assert.match(next,/section\(4,'Source chat genealogy',body4,false\).*section\(5,'Publication footprint',body5,false\).*section\(6,'Evidence, versions & limits',body6,false\)/);
  assert.doesNotMatch(next,/section\(3,'Artifact family & relationships'/);
  const helpers=cut(next,'  const ATLAS_JOURNEYS=','  function renderFlywheelRoute');
- const {route,finish}=vm.runInNewContext(helpers+'\n({route:renderEditorialJourney,finish:renderFinishedCards})',{esc:x=>x,linkSafe:x=>x});
+ const {route,finish}=vm.runInNewContext(helpers+'\n({route:renderEditorialJourney,finish:renderFinishedCards})',{URL,esc:x=>x,linkSafe:x=>x});
  assert.match(route({id:'ART-55'}),/The collage series comes first/);
  const authored=route({id:'ART-04',methodology:{curated_route:['Assemble','Reference','Preflight','Gate','Correct','Ship']}});
  assert.match(authored,/Assemble.*Reference.*Preflight.*Gate.*Correct.*Ship/);
@@ -46,4 +46,24 @@ test('pinned production JS: scope, section numbering and correct rendering',{ski
  assert.equal((finish({id:'ART-55'}).match(/<svg /g)||[]).length,1);
  assert.equal((finish({id:'ART-55'}).match(/<a /g)||[]).length,1);
  assert.equal(finish({id:'ART-04'}),'');
+});
+
+test('Finished product brand registry has 11 identities with the Museum host shared',async()=>{
+ const {default:r}=await import('../api/finished-product-marks.json',{with:{type:'json'}});
+ assert.equal(Object.keys(r.marks).length,11);
+ assert.equal(r.aliases['marquise-museum-archive.vercel.app'],'marquisemuseum.com');
+ assert.equal(Object.values(r.marks).filter(x=>x.type==='svg').length,6);
+ assert.equal(Object.values(r.marks).filter(x=>x.type==='editorial_monogram').length,4);
+ for(const mark of Object.values(r.marks).filter(x=>x.type==='svg')) {
+   assert.match(mark.fill,/^#[a-fA-F0-9]{6}$/);
+   assert.ok(mark.paths.every(x=>/^[a-zA-Z0-9 .,+\-]+$/.test(x)));
+ }
+});
+test('popup text CSS targets only the artifact subject overlay',async()=>{
+ const {patchArtifactExhibitColors}=await import('../api/artifact-exhibit-colors.mjs');
+ const base='<html><head><title>Atlas</title></head><body>Quickpad</body></html>';
+ const html=patchArtifactExhibitColors(base);
+ assert.equal(html.replace(/<style id="atlas-exhibit-reader-colors">[\s\S]*?<\/style>/,''),base);
+ assert.equal((html.match(/#mcubeOverlay\[data-mini-kind="exhibit"\]/g)||[]).length,8);
+ assert.doesNotMatch(html,/#inspector|\.fw-breakthrough|\.qp-/);
 });
