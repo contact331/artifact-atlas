@@ -11,8 +11,8 @@ source-backed journey; 39 need source research. Do not use the editorial schema
 as public chapter copy. Reuse an existing route before drafting a replacement.
 
 Validation: 4 journey checks against the live shipped JS and 3 public baseline
-checks. Browser QC before promotion: open ART-55 and check both Finished
-product links and the five Method steps; open ART-04 and confirm the six existing
+checks. Browser QC before promotion: open ART-55 and check the single Finished
+product link and the five Method steps; open ART-04 and confirm the six existing
 steps and four case cards remain; open an unresearched record, verify no generic
 lifecycle is displayed. Verify the 05 satellite still opens Publication footprint,
 and confirm Quickpad, the base sidebar, and the lattice at desktop and mobile

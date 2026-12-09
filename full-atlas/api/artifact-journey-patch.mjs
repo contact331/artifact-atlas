@@ -38,12 +38,12 @@ export function patchArtifactJourneys(src) {
   function renderFinishedCards(a){
     const j=ATLAS_JOURNEYS[a.id];
     if(j?.status!=='source_backed')return '';
-    const artwork={forum:'<path d="M5 6h22v15H15l-6 5v-5H5z"/><path d="M9 10h14m-14 4h9m-9 4h12"/>',book:'<path d="M5 7h8l3 2 3-2h8v17h-8l-3 2-3-2H5zM16 9v17"/><path d="M8 11h4m-4 4h4m8-4h4m-4 4h4"/>'};
-    return j.finished_links.map(x=>{
-      const source=j.sources[x.source],u=linkSafe(source.url);
-      if(!u||!artwork[x.icon])return '';
-      return '<a class="link-block" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" width="38" height="38" viewBox="0 0 32 32" style="flex:none;margin-inline-end:.65rem;color:#d4a9f4;background:#342047;border-radius:8px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">'+artwork[x.icon]+'</svg><span class="lb-main"><strong>'+esc(x.label)+'</strong><small>'+esc(x.context)+'</small></span><span class="arrow">↗</span></a>';
-    }).join('');
+    const x=j.finished_link;
+    const source=j.sources[x?.source],u=source&&linkSafe(source.url);
+    const icon=x?.icon==='pimp-fashion-collage'?'<path fill="#694781" stroke="none" d="M5 8l17-4 4 20-17 4z"/><path fill="#e1b5ee" stroke="none" d="M9 10l17-2 2 17-17 2z"/><path fill="#302142" stroke="none" d="M10 11l15-2 .9 6.7L10.8 18z"/><path fill="#a16bb9" stroke="none" d="M11 18l7-1 .9 9-7 1z"/><path fill="#eac77a" stroke="none" d="M24.9 16.3l1 7.7-5 .7-.9-7.7z"/><path d="M12.6 16l-.4-3.1 2.5-.3.2 1.7-2.5.3m4.2 1.1-.4-3.3 2.7-.3m-2.5 2 1.9-.2" fill="none" stroke="#f8eafe" stroke-width=".8" stroke-linecap="round"/>':'';
+    if(!u)return '';
+    return '<a class="link-block" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" width="38" height="38" viewBox="0 0 32 32" style="flex:none;margin-inline-end:.65rem;color:#d4a9f4;background:#261832;border-radius:8px" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">'+icon+'</svg><span class="lb-main"><strong>'+esc(x.label)+'</strong><small>'+esc(x.context)+'</small></span><span class="arrow">↗</span></a>';
+
   }
   `;
   once(routeStart, client + routeStart);

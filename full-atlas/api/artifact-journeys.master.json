@@ -415,20 +415,12 @@
         }
       ],
       "limit": "The forum thread has later edits. These sources document stages of the project, not the number of sales or redemptions.",
-      "finished_links": [
-        {
-          "source": "announcement",
-          "icon": "forum",
-          "label": "Read the historical announcement",
-          "context": "Bitcointalk · historical thread, later edits"
-        },
-        {
-          "source": "demo",
-          "icon": "book",
-          "label": "Open the 2018 Pimp Fashion Demo",
-          "context": "Internet Archive · preserved publication"
-        }
-      ]
+      "finished_link": {
+        "source": "announcement",
+        "icon": "pimp-fashion-collage",
+        "label": "Read the historical announcement",
+        "context": "Bitcointalk · historical thread, later edits"
+      }
     },
     "ART-56": {
       "status": "existing_custom",
