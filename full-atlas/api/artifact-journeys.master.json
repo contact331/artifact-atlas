@@ -417,9 +417,9 @@
       "limit": "The forum thread has later edits. These sources document stages of the project, not the number of sales or redemptions.",
       "finished_link": {
         "source": "announcement",
-        "icon": "pimp-fashion-collage",
+        "icon": "bitcointalk-favicon",
         "label": "Read the historical announcement",
-        "context": "Bitcointalk · historical thread, later edits"
+        "context": "bitcointalk.org · Thread opened Feb 2018 · Later edits"
       }
     },
     "ART-56": {
